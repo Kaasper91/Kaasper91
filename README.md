@@ -2,7 +2,7 @@
 
 # Kasper
 
-Things that run in a browser, on a keyboard, or in Microsoft Paint.
+Things that run in a browser or on a keyboard.
 
 </div>
 
