@@ -2,8 +2,7 @@
 
 # Kasper
 
-Things that run in a browser or on a keyboard.
-
+How do i make a repository
 </div>
 
 ---
