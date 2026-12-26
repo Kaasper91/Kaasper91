@@ -13,10 +13,6 @@
 | **Dino Autoplay** | Plays the Chrome dino game for you. | — |
 | **Flappy Woot** | Flappy Bird on a Wooting keyboard: how far you press is how high the bird flies. | [github.com/Kaasper91/Flappy-Woot](https://github.com/Kaasper91/Flappy-Woot) |
 
-## Activity
-
-![GitHub activity: contributions, active days, public repos](assets/stats.svg)
-
 ## Contact
 
 Discord: `kaasper_81898`
