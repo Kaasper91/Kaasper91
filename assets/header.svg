@@ -10,8 +10,6 @@
 
   <rect x="0.5" y="0.5" width="1279" height="223" rx="14" fill="#0a0a0a" stroke="#1f1f1f"/>
 
-  <text x="1228" y="60" text-anchor="end" class="mono" font-size="15" fill="#8a8a8a" letter-spacing="0.04em">github.com/Kaasper91</text>
-
   <text x="56" y="114" class="sans" font-size="68" font-weight="600" fill="#f2f2f2" letter-spacing="-2">Kasper Beers</text>
   <text x="58" y="160" class="sans" font-size="21" fill="#9a9a9a">I build small tools for the web, Discord and Minecraft.</text>
 </svg>
