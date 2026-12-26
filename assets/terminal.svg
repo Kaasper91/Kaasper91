@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="448" viewBox="0 0 1280 448" role="img" aria-labelledby="t-title t-desc">
+  <title id="t-title">Terminal</title>
+  <desc id="t-desc">A terminal types whoami and shows kasper beers. Then it types cat stack.txt and lists TypeScript and JavaScript, HTML and CSS, Cloudflare Workers, Minecraft Fabric mods, and Discord bots. The sequence repeats.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+      .cmd { fill: #ededed; }
+      .val { fill: #f2f2f2; }
+      .out { fill: #a3a3a3; }
+      .cur { fill: #ededed; }
+      .bar { fill: #8a8a8a; font-size: 14px; letter-spacing: 0.04em; }
+    </style>
+
+    <!-- 10s loop. All cyclic animations share dur=10s and begin=0 so their phases stay aligned. -->
+
+    <!-- clip for "$ whoami": types from 0.55s, one char per 0.11s -->
+    <clipPath id="c1">
+      <rect x="48" y="80" width="0" height="40">
+        <animate attributeName="width" dur="10s" begin="0s" repeatCount="indefinite"
+          values="0;0;24.4;36.6;48.8;61;73.2;85.4;97.6;109.8;109.8"
+          keyTimes="0;0.05;0.055;0.066;0.077;0.088;0.099;0.11;0.121;0.132;1"/>
+      </rect>
+    </clipPath>
+
+    <!-- clip for "$ cat stack.txt": types from 2.00s, one char per 0.085s -->
+    <clipPath id="c3">
+      <rect x="48" y="148" width="0" height="40">
+        <animate attributeName="width" dur="10s" begin="0s" repeatCount="indefinite"
+          values="0;0;24.4;36.6;48.8;61;73.2;85.4;97.6;109.8;122;134.2;146.4;158.6;170.8;183;183"
+          keyTimes="0;0.2;0.2085;0.217;0.2255;0.234;0.2425;0.251;0.2595;0.268;0.2765;0.285;0.2935;0.302;0.3105;0.319;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1279" height="447" rx="14" fill="#0a0a0a" stroke="#1f1f1f"/>
+
+  <!-- title bar -->
+  <circle cx="30" cy="27" r="5" fill="#262626"/>
+  <circle cx="48" cy="27" r="5" fill="#262626"/>
+  <circle cx="66" cy="27" r="5" fill="#262626"/>
+  <text x="640" y="32" text-anchor="middle" class="mono bar">kasper@kaasper91: ~</text>
+  <line x1="1" y1="52" x2="1279" y2="52" stroke="#1a1a1a"/>
+
+  <g>
+    <!-- clears at 9.4s, restarts at 10s -->
+    <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.94;0.972;1"/>
+
+    <!-- line 1: $ whoami -->
+    <g clip-path="url(#c1)">
+      <text x="48" y="104" class="mono cmd" font-size="20">$</text>
+      <text x="72.4" y="104" class="mono cmd" font-size="20" textLength="73.2" lengthAdjust="spacing">whoami</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.05;0.142;0.143;1"/>
+      <rect x="48" y="82" width="11" height="26" rx="2" class="cur">
+        <animate attributeName="x" dur="10s" begin="0s" repeatCount="indefinite"
+          values="48;48;72.4;84.6;96.8;109;121.2;133.4;145.6;145.6"
+          keyTimes="0;0.05;0.055;0.066;0.077;0.088;0.099;0.11;0.121;1"/>
+      </rect>
+    </g>
+
+    <!-- line 2: output of whoami -->
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.145;0.167;1"/>
+      <text x="48" y="138" class="mono val" font-size="20">kasper beers</text>
+    </g>
+
+    <!-- line 3: $ cat stack.txt -->
+    <g clip-path="url(#c3)">
+      <text x="48" y="172" class="mono cmd" font-size="20">$</text>
+      <text x="72.4" y="172" class="mono cmd" font-size="20" textLength="158.6" lengthAdjust="spacing">cat stack.txt</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.195;0.196;0.332;0.333;1"/>
+      <rect x="48" y="150" width="11" height="26" rx="2" class="cur">
+        <animate attributeName="x" dur="10s" begin="0s" repeatCount="indefinite"
+          values="48;72.4;84.6;96.8;109;121.2;133.4;145.6;157.8;170;182.2;194.4;206.6;218.8;231;231"
+          keyTimes="0;0.2;0.2085;0.217;0.2255;0.234;0.2425;0.251;0.2595;0.268;0.2765;0.285;0.2935;0.302;0.3105;1"/>
+      </rect>
+    </g>
+
+    <!-- lines 4-8: output of cat stack.txt -->
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.325;0.347;1"/>
+      <text x="48" y="206" class="mono out" font-size="20">TypeScript / JavaScript</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.348;0.37;1"/>
+      <text x="48" y="240" class="mono out" font-size="20">HTML / CSS</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.371;0.393;1"/>
+      <text x="48" y="274" class="mono out" font-size="20">Cloudflare Workers</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.394;0.416;1"/>
+      <text x="48" y="308" class="mono out" font-size="20">Minecraft Fabric mods</text>
+    </g>
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.417;0.439;1"/>
+      <text x="48" y="342" class="mono out" font-size="20">Discord bots</text>
+    </g>
+
+    <!-- line 9: idle prompt with blinking cursor -->
+    <g>
+      <animate attributeName="opacity" dur="10s" begin="0s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.47;0.49;1"/>
+      <text x="48" y="376" class="mono cmd" font-size="20">$</text>
+      <rect x="72.4" y="354" width="11" height="26" rx="2" class="cur">
+        <animate attributeName="opacity" dur="1.1s" begin="4.7s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1"/>
+      </rect>
+    </g>
+  </g>
+</svg>

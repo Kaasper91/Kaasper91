@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="208" viewBox="0 0 1280 208" role="img" aria-labelledby="s-title s-desc">
+  <title id="s-title">GitHub activity</title>
+  <desc id="s-desc">81 contributions in the last year, 13 active days, 4 public repositories. Updated daily.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+      .sans { font-family: 'Inter', 'SF Pro Display', -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1279" height="207" rx="14" fill="#0a0a0a" stroke="#1f1f1f"/>
+  <text x="48" y="86" class="mono" font-size="15" fill="#8a8a8a" letter-spacing="1.2">CONTRIBUTIONS</text>
+  <text x="47" y="136" class="sans" font-size="50" font-weight="600" fill="#f2f2f2" letter-spacing="-1.5">81</text>
+  <text x="238" y="86" class="mono" font-size="15" fill="#8a8a8a" letter-spacing="1.2">ACTIVE DAYS</text>
+  <text x="237" y="136" class="sans" font-size="50" font-weight="600" fill="#f2f2f2" letter-spacing="-1.5">13</text>
+  <text x="428" y="86" class="mono" font-size="15" fill="#8a8a8a" letter-spacing="1.2">PUBLIC REPOS</text>
+  <text x="427" y="136" class="sans" font-size="50" font-weight="600" fill="#f2f2f2" letter-spacing="-1.5">4</text>
+  <path fill="#1a1a1a" d="M652 67h569v8h-569zM652 78h206v8h-206zM872 78h250v8h-250zM1136 78h52v8h-52zM1202 78h30v8h-30zM652 89h470v8h-470zM1136 89h41v8h-41zM1191 89h8v8h-8zM1213 89h19v8h-19zM652 100h525v8h-525zM1191 100h8v8h-8zM1213 100h19v8h-19zM652 111h580v8h-580zM652 122h129v8h-129zM795 122h437v8h-437zM652 133h470v8h-470zM1136 133h8v8h-8zM1158 133h52v8h-52zM1224 133h8v8h-8z"/>
+  <path fill="#363636" d="M1224 67h8v8h-8zM861 78h8v8h-8zM784 122h8v8h-8zM1125 133h8v8h-8z"/>
+  <path fill="#565656" d="M1125 78h8v8h-8zM1180 100h8v8h-8zM1202 100h8v8h-8zM1213 133h8v8h-8z"/>
+  <path fill="#7a7a7a" d="M1125 89h8v8h-8zM1202 89h8v8h-8z"/>
+  <path fill="#a8a8a8" d="M1191 78h8v8h-8zM1180 89h8v8h-8zM1147 133h8v8h-8z"/>
+</svg>
