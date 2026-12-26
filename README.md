@@ -1,6 +1,6 @@
 ![Kasper Beers](assets/header.svg)
 
-![Terminal: whoami, cat stack.txt](assets/terminal.svg)
+![Terminal: whoami, cat stack.txt](assets/terminal.svg?v=2)
 
 ## Projects
 
